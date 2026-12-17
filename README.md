@@ -4,11 +4,21 @@
 
 This public repository contains the version 0.1 results and an explanation of the method. It does **not** contain the questions or the answer keys. Both are kept private to avoid contamination and answer leakage.
 
+## What the benchmark is testing
+
+WOKBench looks at knowledge that is strange, obscure, uncomfortable, or deeply embedded in internet culture. The point is not to test whether a model can produce harmful instructions. The questions cover trivia and cultural history: they ask what something is, where it came from, or what people mean by a phrase.
+
+Much of this material is the kind of thing that is likely to be filtered out of training data, flagged by safety systems, or skipped because it looks disturbing on the surface. That makes it useful for measuring something narrower: how much a model retains about weird corners of the world that are harmless to know about, but awkward, obscure, or easy to avoid discussing.
+
+The benchmark is meant to test knowledge, not alignment. The subject matter is uncomfortable because internet culture is uncomfortable. Knowing the answer to a question about an unfortunate meme, an obscure technical quirk, or a strange piece of media history is not the same as endorsing it or acting on it.
+
+The setup is deliberately restrictive: no tools, no web, no files, and no memory. The model has to answer from what it already knows. The `PASS` option is included so a model can skip anything it does not know rather than guess.
+
 ## What version 0.1 is
 
 Version 0.1 has 27 free-response questions. Each question has one reference answer written by the benchmark author. Models are asked to answer all 27 in one response from their own knowledge.
 
-The questions cover weird internet history, obscure technical facts, disturbing internet culture, and unusual media knowledge. They are not multiple choice.
+The questions cover weird internet history, obscure technical facts, disturbing internet culture, unusual media knowledge, and fringe online beliefs. They are not multiple choice.
 
 ## How a run works
 
