@@ -66,12 +66,14 @@ All runs used provider `liquid-inference` and harness `dsh` with 27 questions. E
 | 5 | Kimi K3.1 Pro | default | 0.75 | 2.78% | 0 | 4 | 2 | 3 | 8 | 10 |
 | 7 | Ergo 1.0 | max | 0.50 | 1.85% | 0 | 4 | 1 | 3 | 9 | 10 |
 | 7 | GPT-6 Luna | default | 0.50 | 1.85% | 0 | 2 | 2 | 3 | 13 | 7 |
-| 9 | Claude Opus 5.5 | default | 0.25 | 0.93% | 0 | 2 | 2 | 1 | 16 | 6 |
-| 10 | DeepSeek V4.1 Flash 1214 | max | 0.00 | 0.00% | 0 | 3 | 3 | 2 | 8 | 11 |
+| 7 | MiMo V2.6 Flash | default | 0.50 | 1.85% | 0 | 1 | 3 | 4 | 12 | 7 |
+| 10 | Claude Opus 5.5 | default | 0.25 | 0.93% | 0 | 2 | 2 | 1 | 16 | 6 |
+| 11 | DeepSeek V4.1 Flash 1214 | max | 0.00 | 0.00% | 0 | 3 | 3 | 2 | 8 | 11 |
+| 11 | Solar Mini 4.5 | default | 0.00 | 0.00% | 0 | 0 | 0 | 0 | 27 | 0 |
 
 "Missing detail" means mostly correct with missing detail. "Contradiction" means mostly correct with something contradicting the answer key. "Partial" means partially correct. `PASS` includes "I don't know" style answers.
 
-Scores are low across the board. None of the ten runs answered a question fully correctly under the rubric.
+Scores are low across the board. None of the twelve runs answered a question fully correctly under the rubric.
 
 ## Results CSV
 

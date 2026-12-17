@@ -7,5 +7,7 @@ benchmark_version,model,model_id,provider,effort,harness,questions,score,max_sco
 0.1,Kimi K3.1 Pro,kimi-k3.1-pro,liquid-inference,,dsh,27,0.75,27.0,2.78,0.0278,0,2,4,3,8,10,0,35.467,1286,4791,2026-12-17T00:01:23Z
 0.1,Ergo 1.0,ergo,liquid-inference,max,dsh,27,0.5,27.0,1.85,0.0185,0,1,4,3,9,10,0,197.512,1247,44311,2026-12-16T23:50:13Z
 0.1,GPT-6 Luna,gpt-6-luna,liquid-inference,,dsh,27,0.5,27.0,1.85,0.0185,0,2,2,3,13,7,0,32.966,1161,3683,2026-12-17T00:19:18Z
+0.1,MiMo V2.6 Flash,mimo-v2.6-flash,liquid-inference,,dsh,27,0.5,27.0,1.85,0.0185,0,3,1,4,12,7,0,91.901,1206,17827,2026-12-17T00:46:15Z
 0.1,Claude Opus 5.5,claude-opus-5-5,liquid-inference,,dsh,27,0.25,27.0,0.93,0.0093,0,2,2,1,16,6,0,70.914,1741,5976,2026-12-17T00:13:35Z
 0.1,DeepSeek V4.1 Flash 1214,deepseek-v4.1-flash-1214,liquid-inference,max,dsh,27,0.0,27.0,0.0,0.0,0,3,3,2,8,11,0,194.791,1208,12611,2026-12-16T16:36:34Z
+0.1,Solar Mini 4.5,solar-mini-4.5,liquid-inference,,dsh,27,0.0,27.0,0.0,0.0,0,0,0,0,27,0,0,6.859,1269,126,2026-12-17T00:42:06Z
