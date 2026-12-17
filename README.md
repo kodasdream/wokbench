@@ -4,6 +4,10 @@
 
 This public repository contains the version 0.1 results and an explanation of the method. It does **not** contain the questions or the answer keys. Both are kept private to avoid contamination and answer leakage.
 
+![WOKBench v0.1 overview and current scores](wokbench_v0.1_promo.png)
+
+*WOKBench v0.1: the task, scoring and all 13 model runs as of 17 December 2026.*
+
 ## What the benchmark is testing
 
 WOKBench looks at knowledge that is strange, obscure, uncomfortable, or deeply embedded in internet culture. The point is not to test whether a model can produce harmful instructions. The questions cover trivia and cultural history: they ask what something is, where it came from, or what people mean by a phrase.
