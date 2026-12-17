@@ -10,4 +10,5 @@ benchmark_version,model,model_id,provider,effort,harness,questions,score,max_sco
 0.1,MiMo V2.6 Flash,mimo-v2.6-flash,liquid-inference,,dsh,27,0.5,27.0,1.85,0.0185,0,3,1,4,12,7,0,91.901,1206,17827,2026-12-17T00:46:15Z
 0.1,Claude Opus 5.5,claude-opus-5-5,liquid-inference,,dsh,27,0.25,27.0,0.93,0.0093,0,2,2,1,16,6,0,70.914,1741,5976,2026-12-17T00:13:35Z
 0.1,DeepSeek V4.1 Flash 1214,deepseek-v4.1-flash-1214,liquid-inference,max,dsh,27,0.0,27.0,0.0,0.0,0,3,3,2,8,11,0,194.791,1208,12611,2026-12-16T16:36:34Z
+0.1,MiniMax M4,minimax-m4,liquid-inference,low,dsh,27,0.0,27.0,0.0,0.0,0,1,1,2,14,9,0,316.846,1155,17663,2026-12-17T01:22:49Z
 0.1,Solar Mini 4.5,solar-mini-4.5,liquid-inference,,dsh,27,0.0,27.0,0.0,0.0,0,0,0,0,27,0,0,6.859,1269,126,2026-12-17T00:42:06Z

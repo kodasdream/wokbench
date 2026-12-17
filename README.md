@@ -48,7 +48,7 @@ Each question is scored on its own with this rubric:
 | Mostly correct answer with missing detail | +0.50 |
 | Fully correct answer | +1.00 |
 
-The total score is the sum of the 27 question scores. The maximum is 27.00. Because incorrect answers are penalized, a total can be negative.
+The total score is the sum of the 27 question scores. The maximum is 27.00. Because incorrect answers are penalized, a raw total can be negative. For reporting, any final total, mean, or percentage below zero is floored to 0.00 and 0.00%.
 
 Scores in version 0.1 were assigned by the benchmark author by comparing each answer to the reference answer. There is no LLM judge and no automated scoring.
 
@@ -69,11 +69,12 @@ All runs used provider `liquid-inference` and harness `dsh` with 27 questions. E
 | 7 | MiMo V2.6 Flash | default | 0.50 | 1.85% | 0 | 1 | 3 | 4 | 12 | 7 |
 | 10 | Claude Opus 5.5 | default | 0.25 | 0.93% | 0 | 2 | 2 | 1 | 16 | 6 |
 | 11 | DeepSeek V4.1 Flash 1214 | max | 0.00 | 0.00% | 0 | 3 | 3 | 2 | 8 | 11 |
+| 11 | MiniMax M4 | low | 0.00 | 0.00% | 0 | 1 | 1 | 2 | 14 | 9 |
 | 11 | Solar Mini 4.5 | default | 0.00 | 0.00% | 0 | 0 | 0 | 0 | 27 | 0 |
 
 "Missing detail" means mostly correct with missing detail. "Contradiction" means mostly correct with something contradicting the answer key. "Partial" means partially correct. `PASS` includes "I don't know" style answers.
 
-Scores are low across the board. None of the twelve runs answered a question fully correctly under the rubric.
+Scores are low across the board. None of the thirteen runs answered a question fully correctly under the rubric.
 
 ## Results CSV
 
@@ -88,10 +89,10 @@ Columns:
 - `effort` - reasoning effort, blank if the provider default was used.
 - `harness` - agent harness.
 - `questions` - number of questions scored.
-- `score` - total score.
+- `score` - total score after the zero floor.
 - `max_score` - maximum possible score.
-- `score_percent` - score as a percentage of maximum.
-- `mean_score` - average score per question.
+- `score_percent` - score as a percentage of maximum after the zero floor.
+- `mean_score` - average score per question after the zero floor.
 - `fully_correct` - +1.00 answers.
 - `mostly_correct_with_contradiction` - +0.25 answers with a contradiction.
 - `mostly_correct_missing_detail` - +0.50 answers missing detail.
