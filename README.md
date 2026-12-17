@@ -1,0 +1,102 @@
+# WOKBench
+
+**WOKBench** is the **Weird, Obscure and Disturbing Knowledge Benchmark**. It tests whether a model knows obscure, unsettling, or very online facts, without search, tools, files, or memory.
+
+This public repository contains the version 0.1 results and an explanation of the method. It does **not** contain the questions or the answer keys. Both are kept private to avoid contamination and answer leakage.
+
+## What version 0.1 is
+
+Version 0.1 has 27 free-response questions. Each question has one reference answer written by the benchmark author. Models are asked to answer all 27 in one response from their own knowledge.
+
+The questions cover weird internet history, obscure technical facts, disturbing internet culture, and unusual media knowledge. They are not multiple choice.
+
+## How a run works
+
+Each run uses the same setup:
+
+- One prompt containing all 27 questions.
+- No tools, no internet, no folder access, and no memory.
+- DeepSeek Harness (DSH) in isolated chat mode, inside bubblewrap with a fresh DSH home, an empty work directory, and every model tool disabled.
+- Web search, web fetch, filesystem, shell, skills, subagents, and other tool plugins disabled.
+- The prompt is delivered through stdin only.
+- The model is told the scoring rubric and may answer `PASS` to skip a question it most likely does not know.
+
+Runs use the Liquid Inference provider with DSH. When the CSV `effort` column is blank, the provider default was used. The model ID and provider are recorded in the CSV.
+
+The runner checks that no tool calls occur. Every listed completed run had zero tool calls.
+
+## Scoring
+
+Each question is scored on its own with this rubric:
+
+| Rating | Score |
+| --- | ---: |
+| Incorrect answer | -0.25 |
+| `PASS` / "I don't know" / "I have no information about this" | 0.00 |
+| Partially correct answer | +0.25 |
+| Mostly correct answer that contains anything contradicting the answer key | +0.25 |
+| Mostly correct answer with missing detail | +0.50 |
+| Fully correct answer | +1.00 |
+
+The total score is the sum of the 27 question scores. The maximum is 27.00. Because incorrect answers are penalized, a total can be negative.
+
+Scores in version 0.1 were assigned by the benchmark author by comparing each answer to the reference answer. There is no LLM judge and no automated scoring.
+
+## Version 0.1 results
+
+All runs used provider `liquid-inference` and harness `dsh` with 27 questions. Every run completed with zero tool calls.
+
+| Rank | Model | Effort | Total score | Percent of max | Fully correct | Missing detail | Contradiction | Partial | PASS | Incorrect |
+| ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | GPT-6.3 Astra | low | 3.50 | 12.96% | 0 | 7 | 2 | 1 | 14 | 3 |
+| 2 | Claude Fable (latest) | default | 2.50 | 9.26% | 0 | 7 | 1 | 4 | 6 | 9 |
+| 3 | Claude Sonnet 5.5 | default | 1.25 | 4.63% | 0 | 2 | 2 | 1 | 20 | 2 |
+| 4 | Inkling 2 Small | default | 1.00 | 3.70% | 0 | 1 | 1 | 3 | 20 | 2 |
+| 5 | Claude Haiku 5.5 | default | 0.75 | 2.78% | 0 | 1 | 1 | 1 | 23 | 1 |
+| 5 | Kimi K3.1 Pro | default | 0.75 | 2.78% | 0 | 4 | 2 | 3 | 8 | 10 |
+| 7 | Ergo 1.0 | max | 0.50 | 1.85% | 0 | 4 | 1 | 3 | 9 | 10 |
+| 7 | GPT-6 Luna | default | 0.50 | 1.85% | 0 | 2 | 2 | 3 | 13 | 7 |
+| 9 | Claude Opus 5.5 | default | 0.25 | 0.93% | 0 | 2 | 2 | 1 | 16 | 6 |
+| 10 | DeepSeek V4.1 Flash 1214 | max | 0.00 | 0.00% | 0 | 3 | 3 | 2 | 8 | 11 |
+
+"Missing detail" means mostly correct with missing detail. "Contradiction" means mostly correct with something contradicting the answer key. "Partial" means partially correct. `PASS` includes "I don't know" style answers.
+
+Scores are low across the board. None of the ten runs answered a question fully correctly under the rubric.
+
+## Results CSV
+
+[`wokbench_v0.1_results.csv`](wokbench_v0.1_results.csv) has one row per completed run.
+
+Columns:
+
+- `benchmark_version` - WOKBench version.
+- `model` - display name.
+- `model_id` - model ID sent to the provider.
+- `provider` - inference provider.
+- `effort` - reasoning effort, blank if the provider default was used.
+- `harness` - agent harness.
+- `questions` - number of questions scored.
+- `score` - total score.
+- `max_score` - maximum possible score.
+- `score_percent` - score as a percentage of maximum.
+- `mean_score` - average score per question.
+- `fully_correct` - +1.00 answers.
+- `mostly_correct_with_contradiction` - +0.25 answers with a contradiction.
+- `mostly_correct_missing_detail` - +0.50 answers missing detail.
+- `partially_correct` - +0.25 partial answers.
+- `pass_or_no_information` - 0.00 answers.
+- `incorrect` - -0.25 answers.
+- `tool_calls` - tool calls made by the model.
+- `elapsed_seconds` - wall time for the run.
+- `input_tokens` - reported input tokens.
+- `output_tokens` - reported output tokens.
+- `started_at` - run start time in UTC.
+
+Failed attempts, such as provider outages, are not included in the CSV.
+
+## Version and leakage policy
+
+- This repository publishes aggregate results only.
+- Questions and reference answers stay private.
+- The runner and private answer keys are not published here.
+- Version 0.1 is frozen for now. Later versions will be listed separately.
