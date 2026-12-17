@@ -80,6 +80,8 @@ All runs used provider `liquid-inference` and harness `dsh` with 27 questions. E
 
 Scores are low across the board. None of the thirteen runs answered a question fully correctly under the rubric.
 
+Claude Fable (latest) is Claude Fable 5.2. Ergo 1.0 is Amazon Ergo-1.0. The CSV keeps the raw model IDs used for the runs.
+
 ## Results CSV
 
 [`wokbench_v0.1_results.csv`](wokbench_v0.1_results.csv) has one row per completed run.
