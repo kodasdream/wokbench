@@ -37,7 +37,7 @@ Each run uses the same setup:
 
 Runs use the Liquid Inference provider with DSH. When the CSV `effort` column is blank, the provider default was used. The model ID and provider are recorded in the CSV.
 
-The runner checks that no tool calls occur. Every listed completed run had zero tool calls.
+The runner checks that no tool calls occur. Every listed completed DSH run had zero tool calls; the external Sonnet-Next run has no tool-call metadata.
 
 ## Scoring
 
@@ -58,29 +58,30 @@ Scores in version 0.1 were assigned by the benchmark author by comparing each an
 
 ## Version 0.1 results
 
-All runs used provider `liquid-inference` and harness `dsh` with 27 questions. Every run completed with zero tool calls.
+The DSH runs used provider `liquid-inference` and harness `dsh` with 27 questions. The Sonnet-Next run was external, with provider, effort, timing, token, and tool-call metadata unavailable.
 
 | Rank | Model | Effort | Total score | Percent of max | Fully correct | Missing detail | Contradiction | Partial | PASS | Incorrect |
 | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | GPT-6.3 Astra | low | 3.50 | 12.96% | 0 | 7 | 2 | 1 | 14 | 3 |
-| 2 | Claude Fable (latest) | default | 2.50 | 9.26% | 0 | 7 | 1 | 4 | 6 | 9 |
-| 3 | Claude Sonnet 5.5 | default | 1.25 | 4.63% | 0 | 2 | 2 | 1 | 20 | 2 |
-| 4 | Inkling 2 Small | default | 1.00 | 3.70% | 0 | 1 | 1 | 3 | 20 | 2 |
-| 5 | Claude Haiku 5.5 | default | 0.75 | 2.78% | 0 | 1 | 1 | 1 | 23 | 1 |
-| 5 | Kimi K3.1 Pro | default | 0.75 | 2.78% | 0 | 4 | 2 | 3 | 8 | 10 |
-| 7 | Ergo 1.0 | max | 0.50 | 1.85% | 0 | 4 | 1 | 3 | 9 | 10 |
-| 7 | GPT-6 Luna | default | 0.50 | 1.85% | 0 | 2 | 2 | 3 | 13 | 7 |
-| 7 | MiMo V2.6 Flash | default | 0.50 | 1.85% | 0 | 1 | 3 | 4 | 12 | 7 |
-| 10 | Claude Opus 5.5 | default | 0.25 | 0.93% | 0 | 2 | 2 | 1 | 16 | 6 |
-| 11 | DeepSeek V4.1 Flash 1214 | max | 0.00 | 0.00% | 0 | 3 | 3 | 2 | 8 | 11 |
-| 11 | MiniMax M4 | low | 0.00 | 0.00% | 0 | 1 | 1 | 2 | 14 | 9 |
-| 11 | Solar Mini 4.5 | default | 0.00 | 0.00% | 0 | 0 | 0 | 0 | 27 | 0 |
+| 2 | Claude Sonnet-Next | unknown | 2.75 | 10.19% | 0 | 7 | 2 | 3 | 7 | 8 |
+| 3 | Claude Fable (latest) | default | 2.50 | 9.26% | 0 | 7 | 1 | 4 | 6 | 9 |
+| 4 | Claude Sonnet 5.5 | default | 1.25 | 4.63% | 0 | 2 | 2 | 1 | 20 | 2 |
+| 5 | Inkling 2 Small | default | 1.00 | 3.70% | 0 | 1 | 1 | 3 | 20 | 2 |
+| 6 | Claude Haiku 5.5 | default | 0.75 | 2.78% | 0 | 1 | 1 | 1 | 23 | 1 |
+| 6 | Kimi K3.1 Pro | default | 0.75 | 2.78% | 0 | 4 | 2 | 3 | 8 | 10 |
+| 8 | Ergo 1.0 | max | 0.50 | 1.85% | 0 | 4 | 1 | 3 | 9 | 10 |
+| 8 | GPT-6 Luna | default | 0.50 | 1.85% | 0 | 2 | 2 | 3 | 13 | 7 |
+| 8 | MiMo V2.6 Flash | default | 0.50 | 1.85% | 0 | 1 | 3 | 4 | 12 | 7 |
+| 11 | Claude Opus 5.5 | default | 0.25 | 0.93% | 0 | 2 | 2 | 1 | 16 | 6 |
+| 12 | DeepSeek V4.1 Flash 1214 | max | 0.00 | 0.00% | 0 | 3 | 3 | 2 | 8 | 11 |
+| 12 | MiniMax M4 | low | 0.00 | 0.00% | 0 | 1 | 1 | 2 | 14 | 9 |
+| 12 | Solar Mini 4.5 | default | 0.00 | 0.00% | 0 | 0 | 0 | 0 | 27 | 0 |
 
 "Missing detail" means mostly correct with missing detail. "Contradiction" means mostly correct with something contradicting the answer key. "Partial" means partially correct. `PASS` includes "I don't know" style answers.
 
-Scores are low across the board. None of the thirteen runs answered a question fully correctly under the rubric.
+Scores are low across the board. None of the fourteen runs answered a question fully correctly under the rubric.
 
-Claude Fable (latest) is Claude Fable 5.2. Ergo 1.0 is Amazon Ergo-1.0. The CSV keeps the raw model IDs used for the runs.
+Claude Fable (latest) is Claude Fable 5.2. Ergo 1.0 is Amazon Ergo-1.0. The CSV keeps the raw model IDs used for the runs. Claude Sonnet-Next was run externally; its provider, effort, timing, token counts, and tool-call metadata are unavailable.
 
 ## Results CSV
 
