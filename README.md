@@ -6,7 +6,7 @@ This public repository contains the version 0.1 results and an explanation of th
 
 ![WOKBench v0.1 launch post](wokbench_v0.1_promo.png)
 
-*WOKBench v0.1 is out now. All current scores are in the launch post.*
+*WOKBench v0.1 is out now. Current percentages are in the launch post.*
 
 ## What the benchmark is testing
 
