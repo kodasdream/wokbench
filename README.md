@@ -37,7 +37,7 @@ Each run uses the same setup:
 
 DSH runs use the Liquid Inference provider. When the CSV `effort` column is blank, the provider default was used. The model ID and provider are recorded in the CSV. The Mistral runs used the Mistral Vibe CLI harness.
 
-The runner checks that no tool calls occur. Every listed completed DSH and Mistral run had zero tool calls; the external Sonnet-Next and Gemini 4 Helium XHigh runs have no tool-call metadata.
+The runner checks that no tool calls occur. Every listed completed DSH and Mistral run had zero tool calls; the external Gemini 4 Helium XHigh and Kimi K3.2-Flash runs have no tool-call metadata.
 
 ## Scoring
 
@@ -58,13 +58,13 @@ Scores in version 0.1 were assigned by the benchmark author by comparing each an
 
 ## Version 0.1 results
 
-The DSH runs used provider `liquid-inference` and harness `dsh` with 27 questions. The Mistral runs used provider `mistral-vibe-cli` and harness `vibe-cli` at `max` effort with tools disabled. The Sonnet-Next and Gemini 4 Helium XHigh runs were external, with provider, timing, token, and tool-call metadata unavailable.
+The DSH runs used provider `liquid-inference` and harness `dsh` with 27 questions. The Mistral runs used provider `mistral-vibe-cli` and harness `vibe-cli` at `max` effort with tools disabled. The Gemini 4 Helium XHigh and Kimi K3.2-Flash runs were external, with provider, timing, token, and tool-call metadata unavailable.
 
 | Rank | Model | Effort | Total score | Percent of max | Fully correct | Missing detail | Contradiction | Partial | PASS | Incorrect |
 | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | GPT-6.3 Astra | low | 3.50 | 12.96% | 0 | 7 | 2 | 1 | 14 | 3 |
 | 2 | Gemini 4 Helium XHigh | xhigh | 3.00 | 11.11% | 1 | 4 | 1 | 2 | 16 | 3 |
-| 3 | Claude Sonnet-Next | unknown | 2.75 | 10.19% | 0 | 7 | 2 | 3 | 7 | 8 |
+| 2 | Kimi K3.2-Flash | unknown | 3.00 | 11.11% | 0 | 5 | 2 | 4 | 12 | 4 |
 | 4 | Claude Fable (latest) | default | 2.50 | 9.26% | 0 | 7 | 1 | 4 | 6 | 9 |
 | 5 | Claude Sonnet 5.5 | default | 1.25 | 4.63% | 0 | 2 | 2 | 1 | 20 | 2 |
 | 5 | Mistral 5 Flash Preview | max | 1.25 | 4.63% | 0 | 3 | 0 | 5 | 13 | 6 |
@@ -84,7 +84,7 @@ The DSH runs used provider `liquid-inference` and harness `dsh` with 27 question
 
 Scores are low across the board. Gemini 4 Helium XHigh has the only fully correct answer so far.
 
-Claude Fable (latest) is Claude Fable 5.2. Ergo 1.0 is Amazon Ergo-1.0. The CSV keeps the raw model IDs used for the runs. Claude Sonnet-Next and Gemini 4 Helium XHigh were run externally; their provider, timing, token counts, and tool-call metadata are unavailable. Mistral 5 Flash Preview and Mistral 5 Nano Preview ran through the Mistral Vibe CLI at `max` effort.
+Claude Fable (latest) is Claude Fable 5.2. Ergo 1.0 is Amazon Ergo-1.0. The CSV keeps the raw model IDs used for the runs. Gemini 4 Helium XHigh and Kimi K3.2-Flash were run externally; their provider, timing, token counts, and tool-call metadata are unavailable. Mistral 5 Flash Preview and Mistral 5 Nano Preview ran through the Mistral Vibe CLI at `max` effort. Claude Sonnet-Next was removed from the table because it was a developer checkpoint and Sonnet 5.6 is already released.
 
 ## Results CSV
 
