@@ -1,7 +1,7 @@
 benchmark_version,model,model_id,provider,effort,harness,questions,score,max_score,score_percent,mean_score,fully_correct,mostly_correct_with_contradiction,mostly_correct_missing_detail,partially_correct,pass_or_no_information,incorrect,tool_calls,elapsed_seconds,input_tokens,output_tokens,started_at
 0.1,GPT-6.3 Astra,gpt-6.3-astra,liquid-inference,low,dsh,27,3.5,27.0,12.96,0.1296,0,2,7,1,14,3,0,45.504,1163,1602,2026-12-17T00:24:22Z
 0.1,Gemini 4 Helium XHigh,gemini-4-helium,external,xhigh,external,27,3.0,27.0,11.11,0.1111,1,1,4,2,16,3,,,,,
-0.1,Kimi K3.2-Flash,kimi-k3.2-flash,external,,external,27,3.0,27.0,11.11,0.1111,0,2,5,4,12,4,,,,,
+0.1,Kimi K3.2-Flash,kimi-k3.2-flash,external,high,external,27,3.0,27.0,11.11,0.1111,0,2,5,4,12,4,,,,,
 0.1,Claude Fable (latest),claude-fable-latest,liquid-inference,,dsh,27,2.5,27.0,9.26,0.0926,0,1,7,4,6,9,0,153.423,1739,13373,2026-12-17T00:06:48Z
 0.1,Claude Sonnet 5.5,claude-sonnet-5-5,liquid-inference,,dsh,27,1.25,27.0,4.63,0.0463,0,2,2,1,20,2,0,14.21,1742,1167,2026-12-17T00:13:35Z
 0.1,Mistral 5 Flash Preview,mistral-5-0-flash,mistral-vibe-cli,max,vibe-cli,27,1.25,27.0,4.63,0.0463,0,0,3,5,13,6,0,121.618,6726,25425,2026-12-17T21:51:29Z

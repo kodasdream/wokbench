@@ -64,7 +64,7 @@ The DSH runs used provider `liquid-inference` and harness `dsh` with 27 question
 | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | GPT-6.3 Astra | low | 3.50 | 12.96% | 0 | 7 | 2 | 1 | 14 | 3 |
 | 2 | Gemini 4 Helium XHigh | xhigh | 3.00 | 11.11% | 1 | 4 | 1 | 2 | 16 | 3 |
-| 2 | Kimi K3.2-Flash | unknown | 3.00 | 11.11% | 0 | 5 | 2 | 4 | 12 | 4 |
+| 2 | Kimi K3.2-Flash | high | 3.00 | 11.11% | 0 | 5 | 2 | 4 | 12 | 4 |
 | 4 | Claude Fable (latest) | default | 2.50 | 9.26% | 0 | 7 | 1 | 4 | 6 | 9 |
 | 5 | Claude Sonnet 5.5 | default | 1.25 | 4.63% | 0 | 2 | 2 | 1 | 20 | 2 |
 | 5 | Mistral 5 Flash Preview | max | 1.25 | 4.63% | 0 | 3 | 0 | 5 | 13 | 6 |
