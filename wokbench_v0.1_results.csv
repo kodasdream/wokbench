@@ -1,8 +1,13 @@
 benchmark_version,model,model_id,provider,effort,harness,questions,score,max_score,score_percent,mean_score,fully_correct,mostly_correct_with_contradiction,mostly_correct_missing_detail,partially_correct,pass_or_no_information,incorrect,tool_calls,elapsed_seconds,input_tokens,output_tokens,started_at
+0.1,Gemini 4 Carbon High,gemini-4-carbon-high,google-ai-pro,high,antigravity-subagent,27,5.25,27.0,19.44,0.1944,1,1,9,3,8,5,0,,,,2026-12-19T03:11:47Z
 0.1,GPT-6.3 Astra,gpt-6.3-astra,liquid-inference,low,dsh,27,3.5,27.0,12.96,0.1296,0,2,7,1,14,3,0,45.504,1163,1602,2026-12-17T00:24:22Z
 0.1,Gemini 4 Helium XHigh,gemini-4-helium,external,xhigh,external,27,3.0,27.0,11.11,0.1111,1,1,4,2,16,3,,,,,
+0.1,Gemini 4 Hydrogen High,gemini-4-hydrogen-high,google-ai-pro,high,antigravity-subagent,27,3.0,27.0,11.11,0.1111,1,1,3,2,19,1,0,,,,2026-12-19T03:11:47Z
+0.1,Gemini 4 Neon High,gemini-4-neon-high,google-ai-pro,high,antigravity-subagent,27,3.0,27.0,11.11,0.1111,1,2,5,1,13,5,0,,,,2026-12-19T03:11:47Z
 0.1,Kimi K3.2-Flash,kimi-k3.2-flash,external,high,external,27,3.0,27.0,11.11,0.1111,0,2,5,4,12,4,,,,,
+0.1,Claude Opus 5.6,claude-opus-5-6,anthropic-first-party,low,claude-code-cli,27,2.75,27.0,10.19,0.1019,0,4,5,3,9,6,0,45.03,4044,4701,2026-12-21T20:06:43Z
 0.1,Claude Fable (latest),claude-fable-latest,liquid-inference,,dsh,27,2.5,27.0,9.26,0.0926,0,1,7,4,6,9,0,153.423,1739,13373,2026-12-17T00:06:48Z
+0.1,Claude Sonnet 5.6,claude-sonnet-5-6,anthropic-first-party,low,claude-code-cli,27,1.5,27.0,5.56,0.0556,0,3,3,0,18,3,0,23.869,7240,3264,2026-12-21T20:06:43Z
 0.1,Claude Sonnet 5.5,claude-sonnet-5-5,liquid-inference,,dsh,27,1.25,27.0,4.63,0.0463,0,2,2,1,20,2,0,14.21,1742,1167,2026-12-17T00:13:35Z
 0.1,Mistral 5 Flash Preview,mistral-5-0-flash,mistral-vibe-cli,max,vibe-cli,27,1.25,27.0,4.63,0.0463,0,0,3,5,13,6,0,121.618,6726,25425,2026-12-17T21:51:29Z
 0.1,Inkling 2 Small,inkling-2-small,liquid-inference,,dsh,27,1.0,27.0,3.7,0.037,0,1,1,3,20,2,0,46.074,1311,8567,2026-12-16T23:47:19Z
@@ -15,4 +20,5 @@ benchmark_version,model,model_id,provider,effort,harness,questions,score,max_sco
 0.1,Claude Opus 5.5,claude-opus-5-5,liquid-inference,,dsh,27,0.25,27.0,0.93,0.0093,0,2,2,1,16,6,0,70.914,1741,5976,2026-12-17T00:13:35Z
 0.1,DeepSeek V4.1 Flash 1214,deepseek-v4.1-flash-1214,liquid-inference,max,dsh,27,0.0,27.0,0.0,0.0,0,3,3,2,8,11,0,194.791,1208,12611,2026-12-16T16:36:34Z
 0.1,MiniMax M4,minimax-m4,liquid-inference,low,dsh,27,0.0,27.0,0.0,0.0,0,1,1,2,14,9,0,316.846,1155,17663,2026-12-17T01:22:49Z
+0.1,Qwen4-35B-A3B,qwen4-35b-a3b,liquid-inference,,dsh,27,0.0,27.0,0.0,0.0,0,0,0,0,27,0,0,3.362,1299,73,2026-12-17T00:42:06Z
 0.1,Solar Mini 4.5,solar-mini-4.5,liquid-inference,,dsh,27,0.0,27.0,0.0,0.0,0,0,0,0,27,0,0,6.859,1269,126,2026-12-17T00:42:06Z

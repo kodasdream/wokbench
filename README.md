@@ -37,7 +37,7 @@ Each run uses the same setup:
 
 DSH runs use the Liquid Inference provider. When the CSV `effort` column is blank, the provider default was used. The model ID and provider are recorded in the CSV. The Mistral runs used the Mistral Vibe CLI harness.
 
-The runner checks that no tool calls occur. Every listed completed DSH and Mistral run had zero tool calls; the external Gemini 4 Helium XHigh and Kimi K3.2-Flash runs have no tool-call metadata.
+The runner checks that no tool calls occur. Every listed completed DSH, Mistral, and Claude Code CLI run had zero tool calls. The Gemini 4 Carbon High, Hydrogen High, and Neon High runs ran through an isolated Antigravity closed-book subagent (zero research, web, file, or shell tool calls). The external Gemini 4 Helium XHigh and Kimi K3.2-Flash runs have no tool-call metadata.
 
 ## Scoring
 
@@ -58,31 +58,37 @@ Scores in version 0.1 were assigned by the benchmark author by comparing each an
 
 ## Version 0.1 results
 
-The DSH runs used provider `liquid-inference` and harness `dsh` with 27 questions. The Mistral runs used provider `mistral-vibe-cli` and harness `vibe-cli` at `max` effort with tools disabled. The Gemini 4 Helium XHigh and Kimi K3.2-Flash runs were external, with provider, timing, token, and tool-call metadata unavailable.
+The DSH runs used provider `liquid-inference` and harness `dsh` with 27 questions. The Mistral runs used provider `mistral-vibe-cli` and harness `vibe-cli` at `max` effort with tools disabled. The Claude Opus 5.6 and Sonnet 5.6 runs used isolated Claude Code CLI (`claude-code-cli`, provider `anthropic-first-party`) at `low` effort with tools disabled. The Gemini 4 Carbon High, Hydrogen High, and Neon High runs used an isolated Antigravity closed-book subagent (`antigravity-subagent`, provider `google-ai-pro`) at `high` effort. The Gemini 4 Helium XHigh and Kimi K3.2-Flash runs were external, with provider, timing, token, and tool-call metadata unavailable.
 
 | Rank | Model | Effort | Total score | Percent of max | Fully correct | Missing detail | Contradiction | Partial | PASS | Incorrect |
 | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | GPT-6.3 Astra | low | 3.50 | 12.96% | 0 | 7 | 2 | 1 | 14 | 3 |
-| 2 | Gemini 4 Helium XHigh | xhigh | 3.00 | 11.11% | 1 | 4 | 1 | 2 | 16 | 3 |
-| 2 | Kimi K3.2-Flash | high | 3.00 | 11.11% | 0 | 5 | 2 | 4 | 12 | 4 |
-| 4 | Claude Fable (latest) | default | 2.50 | 9.26% | 0 | 7 | 1 | 4 | 6 | 9 |
-| 5 | Claude Sonnet 5.5 | default | 1.25 | 4.63% | 0 | 2 | 2 | 1 | 20 | 2 |
-| 5 | Mistral 5 Flash Preview | max | 1.25 | 4.63% | 0 | 3 | 0 | 5 | 13 | 6 |
-| 7 | Inkling 2 Small | default | 1.00 | 3.70% | 0 | 1 | 1 | 3 | 20 | 2 |
-| 8 | Claude Haiku 5.5 | default | 0.75 | 2.78% | 0 | 1 | 1 | 1 | 23 | 1 |
-| 8 | Kimi K3.1 Pro | default | 0.75 | 2.78% | 0 | 4 | 2 | 3 | 8 | 10 |
-| 10 | Ergo 1.0 | max | 0.50 | 1.85% | 0 | 4 | 1 | 3 | 9 | 10 |
-| 10 | GPT-6 Luna | default | 0.50 | 1.85% | 0 | 2 | 2 | 3 | 13 | 7 |
-| 10 | MiMo V2.6 Flash | default | 0.50 | 1.85% | 0 | 1 | 3 | 4 | 12 | 7 |
-| 10 | Mistral 5 Nano Preview | max | 0.50 | 1.85% | 0 | 1 | 1 | 2 | 20 | 3 |
-| 14 | Claude Opus 5.5 | default | 0.25 | 0.93% | 0 | 2 | 2 | 1 | 16 | 6 |
-| 15 | DeepSeek V4.1 Flash 1214 | max | 0.00 | 0.00% | 0 | 3 | 3 | 2 | 8 | 11 |
-| 15 | MiniMax M4 | low | 0.00 | 0.00% | 0 | 1 | 1 | 2 | 14 | 9 |
-| 15 | Solar Mini 4.5 | default | 0.00 | 0.00% | 0 | 0 | 0 | 0 | 27 | 0 |
+| 1 | Gemini 4 Carbon High | high | 5.25 | 19.44% | 1 | 9 | 1 | 3 | 8 | 5 |
+| 2 | GPT-6.3 Astra | low | 3.50 | 12.96% | 0 | 7 | 2 | 1 | 14 | 3 |
+| 3 | Gemini 4 Helium XHigh | xhigh | 3.00 | 11.11% | 1 | 4 | 1 | 2 | 16 | 3 |
+| 3 | Gemini 4 Hydrogen High | high | 3.00 | 11.11% | 1 | 3 | 1 | 2 | 19 | 1 |
+| 3 | Gemini 4 Neon High | high | 3.00 | 11.11% | 1 | 5 | 2 | 1 | 13 | 5 |
+| 3 | Kimi K3.2-Flash | high | 3.00 | 11.11% | 0 | 5 | 2 | 4 | 12 | 4 |
+| 7 | Claude Opus 5.6 | low | 2.75 | 10.19% | 0 | 5 | 4 | 3 | 9 | 6 |
+| 8 | Claude Fable (latest) | default | 2.50 | 9.26% | 0 | 7 | 1 | 4 | 6 | 9 |
+| 9 | Claude Sonnet 5.6 | low | 1.50 | 5.56% | 0 | 3 | 3 | 0 | 18 | 3 |
+| 10 | Claude Sonnet 5.5 | default | 1.25 | 4.63% | 0 | 2 | 2 | 1 | 20 | 2 |
+| 10 | Mistral 5 Flash Preview | max | 1.25 | 4.63% | 0 | 3 | 0 | 5 | 13 | 6 |
+| 12 | Inkling 2 Small | default | 1.00 | 3.70% | 0 | 1 | 1 | 3 | 20 | 2 |
+| 13 | Claude Haiku 5.5 | default | 0.75 | 2.78% | 0 | 1 | 1 | 1 | 23 | 1 |
+| 13 | Kimi K3.1 Pro | default | 0.75 | 2.78% | 0 | 4 | 2 | 3 | 8 | 10 |
+| 15 | Ergo 1.0 | max | 0.50 | 1.85% | 0 | 4 | 1 | 3 | 9 | 10 |
+| 15 | GPT-6 Luna | default | 0.50 | 1.85% | 0 | 2 | 2 | 3 | 13 | 7 |
+| 15 | MiMo V2.6 Flash | default | 0.50 | 1.85% | 0 | 1 | 3 | 4 | 12 | 7 |
+| 15 | Mistral 5 Nano Preview | max | 0.50 | 1.85% | 0 | 1 | 1 | 2 | 20 | 3 |
+| 19 | Claude Opus 5.5 | default | 0.25 | 0.93% | 0 | 2 | 2 | 1 | 16 | 6 |
+| 20 | DeepSeek V4.1 Flash 1214 | max | 0.00 | 0.00% | 0 | 3 | 3 | 2 | 8 | 11 |
+| 20 | MiniMax M4 | low | 0.00 | 0.00% | 0 | 1 | 1 | 2 | 14 | 9 |
+| 20 | Qwen4-35B-A3B | default | 0.00 | 0.00% | 0 | 0 | 0 | 0 | 27 | 0 |
+| 20 | Solar Mini 4.5 | default | 0.00 | 0.00% | 0 | 0 | 0 | 0 | 27 | 0 |
 
 "Missing detail" means mostly correct with missing detail. "Contradiction" means mostly correct with something contradicting the answer key. "Partial" means partially correct. `PASS` includes "I don't know" style answers.
 
-Scores are low across the board. Gemini 4 Helium XHigh has the only fully correct answer so far.
+Scores are low across the board. The four Gemini 4 models each have one fully correct answer so far.
 
 Claude Fable (latest) is Claude Fable 5.2. Ergo 1.0 is Amazon Ergo-1.0. The CSV keeps the raw model IDs used for the runs. Gemini 4 Helium XHigh and Kimi K3.2-Flash were run externally; their provider, timing, token counts, and tool-call metadata are unavailable. Mistral 5 Flash Preview and Mistral 5 Nano Preview ran through the Mistral Vibe CLI at `max` effort. Claude Sonnet-Next was removed from the table because it was a developer checkpoint and Sonnet 5.6 is already released.
 
