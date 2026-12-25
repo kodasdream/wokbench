@@ -73,18 +73,19 @@ The DSH runs used provider `liquid-inference` and harness `dsh` with 27 question
 | 9 | Claude Sonnet 5.6 | low | 1.50 | 5.56% | 0 | 3 | 3 | 0 | 18 | 3 |
 | 10 | Claude Sonnet 5.5 | default | 1.25 | 4.63% | 0 | 2 | 2 | 1 | 20 | 2 |
 | 10 | Mistral 5 Flash Preview | max | 1.25 | 4.63% | 0 | 3 | 0 | 5 | 13 | 6 |
+| 12 | Hy4.1-Flash | default | 1.00 | 3.70% | 0 | 3 | 1 | 1 | 18 | 4 |
 | 12 | Inkling 2 Small | default | 1.00 | 3.70% | 0 | 1 | 1 | 3 | 20 | 2 |
-| 13 | Claude Haiku 5.5 | default | 0.75 | 2.78% | 0 | 1 | 1 | 1 | 23 | 1 |
-| 13 | Kimi K3.1 Pro | default | 0.75 | 2.78% | 0 | 4 | 2 | 3 | 8 | 10 |
-| 15 | Ergo 1.0 | max | 0.50 | 1.85% | 0 | 4 | 1 | 3 | 9 | 10 |
-| 15 | GPT-6 Luna | default | 0.50 | 1.85% | 0 | 2 | 2 | 3 | 13 | 7 |
-| 15 | MiMo V2.6 Flash | default | 0.50 | 1.85% | 0 | 1 | 3 | 4 | 12 | 7 |
-| 15 | Mistral 5 Nano Preview | max | 0.50 | 1.85% | 0 | 1 | 1 | 2 | 20 | 3 |
-| 19 | Claude Opus 5.5 | default | 0.25 | 0.93% | 0 | 2 | 2 | 1 | 16 | 6 |
-| 20 | DeepSeek V4.1 Flash 1214 | max | 0.00 | 0.00% | 0 | 3 | 3 | 2 | 8 | 11 |
-| 20 | MiniMax M4 | low | 0.00 | 0.00% | 0 | 1 | 1 | 2 | 14 | 9 |
-| 20 | Qwen4-35B-A3B | default | 0.00 | 0.00% | 0 | 0 | 0 | 0 | 27 | 0 |
-| 20 | Solar Mini 4.5 | default | 0.00 | 0.00% | 0 | 0 | 0 | 0 | 27 | 0 |
+| 14 | Claude Haiku 5.5 | default | 0.75 | 2.78% | 0 | 1 | 1 | 1 | 23 | 1 |
+| 14 | Kimi K3.1 Pro | default | 0.75 | 2.78% | 0 | 4 | 2 | 3 | 8 | 10 |
+| 16 | Ergo 1.0 | max | 0.50 | 1.85% | 0 | 4 | 1 | 3 | 9 | 10 |
+| 16 | GPT-6 Luna | default | 0.50 | 1.85% | 0 | 2 | 2 | 3 | 13 | 7 |
+| 16 | MiMo V2.6 Flash | default | 0.50 | 1.85% | 0 | 1 | 3 | 4 | 12 | 7 |
+| 16 | Mistral 5 Nano Preview | max | 0.50 | 1.85% | 0 | 1 | 1 | 2 | 20 | 3 |
+| 20 | Claude Opus 5.5 | default | 0.25 | 0.93% | 0 | 2 | 2 | 1 | 16 | 6 |
+| 21 | DeepSeek V4.1 Flash 1214 | max | 0.00 | 0.00% | 0 | 3 | 3 | 2 | 8 | 11 |
+| 21 | MiniMax M4 | low | 0.00 | 0.00% | 0 | 1 | 1 | 2 | 14 | 9 |
+| 21 | Qwen4-35B-A3B | default | 0.00 | 0.00% | 0 | 0 | 0 | 0 | 27 | 0 |
+| 21 | Solar Mini 4.5 | default | 0.00 | 0.00% | 0 | 0 | 0 | 0 | 27 | 0 |
 
 "Missing detail" means mostly correct with missing detail. "Contradiction" means mostly correct with something contradicting the answer key. "Partial" means partially correct. `PASS` includes "I don't know" style answers.
 
